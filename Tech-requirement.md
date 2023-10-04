@@ -1,8 +1,12 @@
-Данный проект представляет из себя игру "100 спичек", расчитанную на двоих игроков.
+This project is a game “100 matches”, designed for two players.
 
-Игра заключается в следующем: на столе лежит 100 спичек. Игроки по очереди берут со стола от 1 до 10 спичек. Побеждает тот, кто взял последнюю спичку.
+Rules of the game: there are 100 matches on the table. Players take turns taking from 1 to 10 matches from the table. The one who took the last match wins.
 
-Проект реализован в виде интерактивного меню в текстовой консоли. 
-Первый пункт меню: Правила. В данном пункте участникам обьясняются правила игры.
-Второй пункт меню: Новая игра. Выбирая данный пункт, участники запускают игровой процесс.  
-Третий пункт меню: Авторы. В данном пункте можно увидеть имена, фамилии и группу людей, принимавших участие в созд
+The project is implemented as an interactive menu in a text console.
+First menu item: Rules. This menu item explains the rules of the game to players.
+Second menu item: New game. By selecting this menu item, players start the game process.
+Third menu item: Authors. In this menu item, players can see the names and surnames of the people who took part in the creation of the project.
+Fourth menu item: Exit. When this menu item is selected, the console exits.
+
+Accepted arguments on the command line are integers. These numbers represent the number of matches that player #1 or player #2 takes.
+
